@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c2avryiff044d"]
+
+[ext_resource type="PackedScene" uid="uid://dxmho8asgk1f6" path="res://player.tscn" id="1_mlf6e"]
+[ext_resource type="Script" uid="uid://c2445b6ec8c3p" path="res://Player.cs" id="2_po0ka"]
+[ext_resource type="Texture2D" uid="uid://neinc785lt3k" path="res://icon.svg" id="3_v1wow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_po0ka"]
+size = Vector2(468, 112)
+
+[node name="GameScene" type="Node2D" unique_id=834929379]
+position = Vector2(43, 12)
+
+[node name="Player" parent="." unique_id=1831396914 instance=ExtResource("1_mlf6e")]
+position = Vector2(66, 66)
+script = ExtResource("2_po0ka")
+
+[node name="Node" type="StaticBody2D" parent="." unique_id=2008323135]
+position = Vector2(2, 335)
+scale = Vector2(2.3291018, 1.0446713)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node" unique_id=298273223]
+position = Vector2(237, 251)
+shape = SubResource("RectangleShape2D_po0ka")
+
+[node name="Sprite2D" type="Sprite2D" parent="Node" unique_id=309218271]
+position = Vector2(236.99998, 250)
+scale = Vector2(3.6311998, -0.87705934)
+texture = ExtResource("3_v1wow")
