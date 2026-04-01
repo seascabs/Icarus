@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="TestProject"
+config/name="Icarus"
 run/main_scene="uid://c2avryiff044d"
 config/features=PackedStringArray("4.6", "C#", "Forward Plus")
 config/icon="res://icon.svg"

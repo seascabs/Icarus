@@ -11,7 +11,7 @@ size = Vector2(468, 112)
 position = Vector2(43, 12)
 
 [node name="Player" parent="." unique_id=1831396914 instance=ExtResource("1_mlf6e")]
-position = Vector2(66, 66)
+position = Vector2(103, 62)
 script = ExtResource("2_po0ka")
 
 [node name="Node" type="StaticBody2D" parent="." unique_id=2008323135]
